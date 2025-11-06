@@ -1,0 +1,262 @@
+.modal-backdrop {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: rgba(0, 0, 0, 0.4);
+	z-index: 99999 !important;
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	pointer-events: auto;
+}
+
+.modal-container {
+	width: 100%;
+	max-width: 100%;
+	height: 75vh;
+	max-height: calc(75vh + env(safe-area-inset-bottom));
+	background: transparent;
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	position: relative;
+	z-index: 99999 !important;
+	/* Native iOS/Android animation support */
+	will-change: transform;
+}
+
+.modal-content {
+	background: var(--ion-color-white);
+	border-radius: 20px 20px 0 0;
+	width: 100%;
+	height: 100%;
+	max-height: 75vh;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	background-color: var(--ion-color-light);
+	position: relative;
+	z-index: 2147483647 !important;
+	border-top-left-radius: 20px;
+	border-top-right-radius: 20px;
+}
+
+.scroll-area {
+	flex: 1;
+	overflow-y: auto;
+	-webkit-overflow-scrolling: touch;
+	padding: 12px 8px;
+}
+
+.modal-header {
+	text-align: center;
+	padding: 15px 15px 20px;
+	padding-top: 20px;
+	background: var(--ion-color-white);
+	position: relative;
+	border-radius: 20px 20px 0 0;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+
+	h2 {
+		font-size: 16px;
+		font-weight: 600;
+		color: var(--ion-color-dark);
+		margin: 0;
+	}
+
+	.close-btn {
+		position: absolute;
+		top: 15px;
+		right: 15px;
+		background: transparent;
+		border: none;
+		cursor: pointer;
+		padding: 8px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		color: var(--ion-color-dark);
+		opacity: 0.7;
+		transition: opacity 0.2s;
+
+		&:hover {
+			opacity: 1;
+		}
+
+		svg {
+			width: 20px;
+			height: 20px;
+		}
+	}
+}
+
+.avios-card {
+	display: flex;
+	align-items: center;
+	background: var(--ion-color-white);
+	border-radius: var(--radius-lg);
+	padding: 15px 10px;
+	margin-bottom: 10px;
+	gap: 16px;
+
+	.avios-logo img {
+		width: 60px;
+		height: 60px;
+	}
+
+	.avios-balance {
+
+		h3 {
+			font-size: 40px;
+			font-weight: 300;
+			line-height: 40px;
+			margin: 0;
+		}
+
+		p {
+			font-size: 12px;
+			margin: 0;
+		}
+	}
+}
+
+.transactions {
+	background: var(--ion-color-white);
+	padding: 15px 10px;
+	border-radius: var(--radius-lg);
+
+	h3 {
+		font-size: 16px;
+		font-weight: 600;
+		margin: 0;
+		margin-bottom: 4px;
+	}
+
+	.transaction-item {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 16px;
+		padding: 15px 0;
+		border-bottom: 1px solid var(--ion-color-light);
+
+		.tx-left {
+			flex: 1;
+			min-width: 0;
+
+			.tx-title {
+				font-size: 16px;
+				font-weight: 500;
+				line-height: 18px;
+				margin-bottom: 4px;
+			}
+
+			.tx-date {
+				font-size: 12px;
+				opacity: 0.7;
+			}
+		}
+
+		.tx-center {
+			width: 86px;
+			flex-shrink: 0;
+
+			.tx-status {
+				font-size: 16px;
+				opacity: 0.7;
+			}
+		}
+
+		.tx-right {
+			width: 38px;
+			flex-shrink: 0;
+			text-align: right;
+
+			.tx-points {
+				font-size: 16px;
+				font-weight: 700;
+			}
+		}
+	}
+
+	.view-all {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		font-size: 13px;
+		font-weight: 600;
+		margin-top: 15px;
+		cursor: pointer;
+
+		svg {
+			width: 20px;
+			height: 20px;
+			color: var(--ion-color-dark);
+		}
+	}
+}
+
+/* Skeleton Loading Styles - Using global.scss skeleton class */
+.skeleton-card {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	padding: 15px 10px;
+}
+
+.skeleton-logo {
+	width: 60px;
+	height: 60px;
+	border-radius: 8px;
+}
+
+.skeleton-balance {
+	height: 2.5rem;
+	width: 80px;
+	margin-bottom: 8px;
+}
+
+.skeleton-label {
+	height: 0.75rem;
+	width: 100px;
+}
+
+.skeleton-title {
+	height: 1rem;
+	width: 150px;
+	margin-bottom: 15px;
+}
+
+.skeleton-item {
+	padding: 15px 0;
+	border-bottom: 1px solid var(--ion-color-light);
+}
+
+.skeleton-tx-title {
+	height: 14px;
+	width: 180px;
+	margin-bottom: 8px;
+}
+
+.skeleton-tx-date {
+	height: 12px;
+	width: 120px;
+}
+
+.skeleton-tx-status {
+	height: 14px;
+	width: 80px;
+}
+
+.skeleton-tx-points {
+	height: 14px;
+	width: 50px;
+}
+
+.skeleton-view-all {
+	height: 13px;
+	width: 80px;
+	margin-top: 15px;
+}

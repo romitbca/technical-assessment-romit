@@ -1,0 +1,17 @@
+<app-header></app-header>
+
+<ion-content class="ion-padding">
+	<div class="cards-grid mb-10">
+		<avios-card [attr.loading]="isLoading ? '' : null"></avios-card>
+		<qpoints-card [attr.loading]="isLoading ? '' : null"></qpoints-card>
+	</div>
+
+	<div class="quick-grid">
+		<activity-card [attr.loading]="isLoading ? '' : null"></activity-card>
+		<benefits-card [attr.loading]="isLoading ? '' : null"></benefits-card>
+	</div>
+
+</ion-content>
+<app-avios-modal [(isOpen)]="isModalOpen" [loading]="isModalLoading"></app-avios-modal>
+
+<app-footer></app-footer>

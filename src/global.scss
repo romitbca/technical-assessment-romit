@@ -1,0 +1,118 @@
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+	--ion-color-primary: #8E2157;
+	--ion-color-primary-rgb: 142, 33, 87;
+
+	--ion-color-blue-gray: #4A525D;
+	--ion-color-light: #f3f3fb;
+	--ion-color-dark: #1a1a1a;
+
+	--ion-color-white: #ffffff;
+
+	--ion-font-family: 'Open Sans', sans-serif;
+
+	--spacing-xs: 4px;
+	--spacing-sm: 8px;
+	--spacing-md: 16px;
+	--spacing-lg: 24px;
+	--spacing-xl: 32px;
+
+	--radius-sm: 6px;
+	--radius-md: 12px;
+	--radius-lg: 20px;
+}
+
+html,
+body,
+ion-app,
+ion-content,
+ion-toolbar,
+ion-header,
+ion-footer,
+ion-title,
+ion-item,
+ion-label,
+ion-button {
+	font-family: var(--ion-font-family) !important;
+	letter-spacing: 0.2px;
+	color: var(--ion-color-dark);
+}
+
+.ion-page {
+	background-color: var(--ion-color-light);
+}
+
+ion-content {
+	background-color: var(--ion-color-light) !important;
+
+}
+
+ion-content::part(scroll) {
+	--padding-start: 10px;
+	--padding-end: 10px;
+	--padding-top: 4px;
+	--padding-bottom: 4px;
+	background-color: var(--ion-color-light) !important;
+}
+
+.no-margin {
+	margin: 0 !important;
+}
+
+.mb-10 {
+	margin-bottom: 10px !important;
+}
+
+p {
+	margin: 0;
+}
+
+ion-card {
+	--background: transparent !important;
+	--color: inherit !important;
+	box-shadow: none !important;
+	margin: 0 !important;
+}
+
+ion-toolbar {
+	--background: var(--ion-color-white);
+}
+
+ion-modal::part(content) {
+	background: var(--ion-color-blue-gray);
+}
+
+/* Skeleton Loading Styles - Global */
+.skeleton {
+	background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+	background-size: 200% 100%;
+	animation: skeleton-loading 1.5s ease-in-out infinite;
+	border-radius: 4px;
+}
+
+@keyframes skeleton-loading {
+	0% {
+		background-position: 200% 0;
+	}
+
+	100% {
+		background-position: -200% 0;
+	}
+}
+
+.content-hidden {
+	display: none;
+}

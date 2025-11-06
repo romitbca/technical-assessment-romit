@@ -1,0 +1,7 @@
+{
+  "name": "qatar-airways-rewards",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
